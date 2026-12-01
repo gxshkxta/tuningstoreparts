@@ -3,7 +3,6 @@
    ============================================================ */
 
 /* ---------- BRAND ---------- */
-
 .brand {
     display: flex;
     align-items: center;
@@ -29,7 +28,6 @@
 }
 
 /* ---------- NAV ---------- */
-
 .main-nav {
     display: flex;
     align-items: center;
@@ -80,7 +78,6 @@
 }
 
 /* ---------- SUBMENU ---------- */
-
 .submenu {
     position: absolute;
     top: calc(100% + 4px);
@@ -124,7 +121,6 @@
 }
 
 /* ---------- BUTTONS ---------- */
-
 .btn {
     display: inline-flex;
     align-items: center;
@@ -171,7 +167,6 @@
 }
 
 /* ---------- QUICK CALCULATOR ---------- */
-
 .quick-calculator {
     background-color: #ffffff;
     border: 1px solid #dce1e5;
@@ -232,14 +227,12 @@
     box-shadow: 0 0 0 3px rgba(47, 79, 107, 0.15);
 }
 
-/* Двуколонен ред в calculator */
 .calc-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 12px;
 }
 
-/* Checkbox grid */
 .calc-checkbox-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -283,7 +276,6 @@
 }
 
 /* ---------- SERVICE CARDS ---------- */
-
 .service-card {
     background-color: #ffffff;
     border: 1px solid #dce1e5;
@@ -321,7 +313,6 @@
 }
 
 /* ---------- MOBILE NAV TOGGLE ---------- */
-
 .nav-toggle {
     display: none;
     width: 40px;
@@ -361,7 +352,6 @@
 .nav-toggle-icon::after  { top: 6px;  }
 
 /* ---------- PRODUCT CARDS ---------- */
-
 .product-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -447,7 +437,6 @@
 }
 
 /* ---------- FILTER BAR ---------- */
-
 .filter-bar {
     display: flex;
     flex-wrap: wrap;
@@ -480,7 +469,6 @@
 }
 
 /* ---------- DETAIL PAGE ---------- */
-
 .detail-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -524,8 +512,7 @@
     margin: 0;
 }
 
-/* ---------- RESPONSIVE за calculator ---------- */
-
+/* ---------- RESPONSIVE ---------- */
 @media (max-width: 900px) {
     .calc-checkbox-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -542,120 +529,5 @@
     .detail-grid {
         grid-template-columns: 1fr;
         gap: 24px;
-    }
-}
-/* ============================================================
-   NEON SIGN (горе вдясно, имитация на стара реклама)
-   ============================================================ */
-
-.hero-right {
-    display: flex;
-    justify-content: flex-end;
-    align-items: flex-start;
-    padding-top: 24px;
-    padding-right: 24px;
-    pointer-events: none;  /* за да не пречи на кликове извън буквите */
-}
-
-.neon-sign {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 16px;
-    pointer-events: auto;
-    font-family: Calibri, Arial, sans-serif;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-}
-
-.neon-line {
-    display: block;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 1.25rem;
-    line-height: 1.15;
-    text-align: right;
-    color: #e8f4ff;
-    padding: 4px 8px;
-    border-radius: 4px;
-    transition: text-shadow 0.3s, color 0.3s;
-    /* Основен неонов glow */
-    text-shadow:
-        0 0 4px rgba(255, 255, 255, 0.9),
-        0 0 10px rgba(160, 220, 255, 0.8),
-        0 0 20px rgba(100, 180, 255, 0.7),
-        0 0 40px rgba(70, 150, 255, 0.5);
-    animation: neon-flicker 4s infinite;
-}
-
-.neon-line:hover,
-.neon-line:focus-visible {
-    color: #ffffff;
-    text-shadow:
-        0 0 6px rgba(255, 255, 255, 1),
-        0 0 14px rgba(180, 230, 255, 0.95),
-        0 0 26px rgba(120, 200, 255, 0.9),
-        0 0 50px rgba(80, 160, 255, 0.7);
-}
-
-/* Различни скорости / закъснения — имитира "счупена" реклама */
-.neon-line-1 { animation-delay: 0s;    animation-duration: 4s;   }
-.neon-line-2 { animation-delay: 0.7s;  animation-duration: 5.5s; }
-.neon-line-3 { animation-delay: 1.4s;  animation-duration: 3.8s; }
-.neon-line-4 { animation-delay: 2.1s;  animation-duration: 6.2s; }
-
-/* Само втората дума леко "трепти" по-често */
-.neon-line-2 {
-    animation-name: neon-flicker-hard;
-}
-
-@keyframes neon-flicker {
-    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
-        opacity: 1;
-        filter: brightness(1);
-    }
-    20%, 22%, 24%, 55% {
-        opacity: 0.72;
-        filter: brightness(0.85);
-    }
-    90% {
-        opacity: 0.9;
-        filter: brightness(0.95);
-    }
-}
-
-@keyframes neon-flicker-hard {
-    0%, 100% {
-        opacity: 1;
-        filter: brightness(1);
-    }
-    45% {
-        opacity: 0.5;
-        filter: brightness(0.6);
-    }
-    46% {
-        opacity: 1;
-        filter: brightness(1.1);
-    }
-    47% {
-        opacity: 0.3;
-        filter: brightness(0.5);
-    }
-    48% {
-        opacity: 1;
-    }
-}
-
-/* Намалена анимация → уважаваме предпочитанията на потребителя */
-@media (prefers-reduced-motion: reduce) {
-    .neon-line {
-        animation: none;
-    }
-}
-
-/* Mobile — скриваме неона */
-@media (max-width: 1024px) {
-    .hero-right {
-        display: none;
     }
 }

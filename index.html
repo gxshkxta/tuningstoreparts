@@ -34,7 +34,7 @@
                             <li><a href="calculator.html" class="submenu-link">Оценка на автомобил</a></li>
                             <li><a href="calculator.html" class="submenu-link">Калкулатор</a></li>
                             <li><a href="photo-estimate.html" class="submenu-link">Оценка по снимки</a></li>
-                            <li><a href="buy-cars.html" class="submenu-link">Как работи</a></li>
+                            <li><a href="how-it-works.html" class="submenu-link">Как работи</a></li>
                         </ul>
                     </li>
                     <li class="nav-item has-submenu">
@@ -66,7 +66,7 @@
                         <a href="about.html" class="nav-link" aria-expanded="false" aria-haspopup="true">За нас</a>
                         <ul class="submenu">
                             <li><a href="about.html" class="submenu-link">За TuningStoreParts</a></li>
-                            <li><a href="buy-cars.html" class="submenu-link">Как работим</a></li>
+                            <li><a href="how-it-works.html" class="submenu-link">Как работим</a></li>
                             <li><a href="about.html" class="submenu-link">Рециклиране</a></li>
                         </ul>
                     </li>
@@ -84,60 +84,31 @@
             <div class="container hero-grid">
 
                 <div class="hero-left">
-
                     <h1 class="hero-slogan">
-    Дай цена на старата си кола.<br>
-    Намери част за следващата.
-</h1>
+                        Дай цена на старата си кола.<br>
+                        Намери част за следващата.
+                    </h1>
 
                     <form class="quick-calculator" id="quickCalculator" novalidate>
-
                         <p class="calc-title">Изчисли стойността</p>
 
-                        <!-- Марка -->
+                        <!-- Марка (Input за да работи calculator.js) -->
                         <div class="calc-field">
                             <label for="qc-make">Марка</label>
-                            <select id="qc-make" name="make" required>
-                                <option value="">— Изберете марка —</option>
-                                <option>Volkswagen</option>
-                                <option>BMW</option>
-                                <option>Mercedes-Benz</option>
-                                <option>Audi</option>
-                                <option>Opel</option>
-                                <option>Ford</option>
-                                <option>Peugeot</option>
-                                <option>Renault</option>
-                                <option>Toyota</option>
-                                <option>Citroën</option>
-                                <option>Fiat</option>
-                                <option>Honda</option>
-                                <option>Hyundai</option>
-                                <option>Kia</option>
-                                <option>Mazda</option>
-                                <option>Nissan</option>
-                                <option>Seat</option>
-                                <option>Škoda</option>
-                                <option>Suzuki</option>
-                                <option>Volvo</option>
-                                <option>Друга</option>
-                            </select>
+                            <input type="text" id="qc-make" name="make" placeholder="напр. Volkswagen" autocomplete="off" required>
                         </div>
 
                         <!-- Модел -->
                         <div class="calc-field">
                             <label for="qc-model">Модел</label>
-                            <input type="text" id="qc-model" name="model"
-                                   placeholder="напр. Golf 4"
-                                   autocomplete="off" required>
+                            <input type="text" id="qc-model" name="model" placeholder="напр. Golf 4" autocomplete="off" required>
                         </div>
 
-                        <!-- Година + Състояние (2 колони) -->
+                        <!-- Година + Състояние -->
                         <div class="calc-row">
                             <div class="calc-field">
                                 <label for="qc-year">Година</label>
-                                <input type="number" id="qc-year" name="year"
-                                       placeholder="2010" min="1950" max="2026"
-                                       inputmode="numeric" required>
+                                <input type="number" id="qc-year" name="year" placeholder="2010" min="1950" max="2026" inputmode="numeric" required>
                             </div>
                             <div class="calc-field">
                                 <label for="qc-condition">Състояние</label>
@@ -152,7 +123,7 @@
                             </div>
                         </div>
 
-                        <!-- Компоненти (чекбоксове) -->
+                        <!-- Компоненти -->
                         <div class="calc-field">
                             <label>Налични компоненти</label>
                             <div class="calc-checkbox-grid">
@@ -167,12 +138,8 @@
                             </div>
                         </div>
 
-                        <button type="submit" class="btn btn-primary btn-block">
-                            Изчисли стойността
-                        </button>
-
+                        <button type="submit" class="btn btn-primary btn-block">Изчисли стойността</button>
                     </form>
-
                 </div>
 
                 <div class="hero-right" aria-hidden="true"></div>
@@ -182,7 +149,6 @@
 
         <section class="services" aria-label="Основни услуги">
             <div class="container services-grid">
-
                 <article class="service-card">
                     <h2>Изкупуване</h2>
                     <p>Купуваме автомобили за скрап и части по най-добра цена, с бърза оценка и организиран транспорт.</p>
@@ -200,7 +166,6 @@
                     <p>Аксесоари за интериор, екстериор и осветление — практични решения за всеки автомобил.</p>
                     <a href="accessories.html" class="btn btn-outline">Разгледай аксесоари</a>
                 </article>
-
             </div>
         </section>
 
