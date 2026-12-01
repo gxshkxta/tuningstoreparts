@@ -11,7 +11,7 @@
     var DATA_URL = "assets/data/vetrobrani.json";
 
     /* DOM */
-    var titleEl, breadcrumbEl, gridEl, searchEl, emptyEl;
+    var titleEl, breadcrumbEl, gridEl, searchEl, emptyEl, backEl;
 
     /* State */
     var allBrands = [];
@@ -116,11 +116,13 @@
         if (mode === "brands") {
             titleEl.textContent = "Ветробрани";
             breadcrumbEl.innerHTML = '<a href="index.html">Начало</a> · <a href="accessories.html">Автоаксесоари</a> · <span>Ветробрани</span>';
+            if (backEl) backEl.hidden = true;
             searchEl.placeholder = "Търси марка…";
             document.title = "Ветробрани — TuningStoreParts";
         } else {
             titleEl.textContent = brand.name;
             breadcrumbEl.innerHTML = '<a href="index.html">Начало</a> · <a href="vetrobrani.html">Ветробрани</a> · <span>' + escapeHtml(brand.name) + '</span>';
+            if (backEl) backEl.hidden = false;
             searchEl.placeholder = "Търси модел…";
             document.title = brand.name + " — Ветробрани | TuningStoreParts";
         }
@@ -167,6 +169,7 @@
         gridEl = document.getElementById("vbGrid");
         searchEl = document.getElementById("vbSearch");
         emptyEl = document.getElementById("vbEmpty");
+        backEl = document.getElementById("vbBack");
 
         if (!gridEl) return;
 
