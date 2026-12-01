@@ -116,13 +116,13 @@
         if (mode === "brands") {
             titleEl.textContent = "Ветробрани";
             breadcrumbEl.innerHTML = '<a href="index.html">Начало</a> · <a href="accessories.html">Автоаксесоари</a> · <span>Ветробрани</span>';
-            if (backEl) backEl.hidden = true;
+            if (backEl) backEl.style.display = "none"; // Скриваме бутона
             searchEl.placeholder = "Търси марка…";
             document.title = "Ветробрани — TuningStoreParts";
         } else {
             titleEl.textContent = brand.name;
             breadcrumbEl.innerHTML = '<a href="index.html">Начало</a> · <a href="vetrobrani.html">Ветробрани</a> · <span>' + escapeHtml(brand.name) + '</span>';
-            if (backEl) backEl.hidden = false;
+            if (backEl) backEl.style.display = "inline-flex"; // Показваме бутона
             searchEl.placeholder = "Търси модел…";
             document.title = brand.name + " — Ветробрани | TuningStoreParts";
         }
