@@ -1,0 +1,197 @@
+/* ============================================================
+   TUNINGSTOREPARTS — RESPONSIVE
+   Breakpoints: 1920 / 1440 / 1366 / 1024 / 768 / 390 / 375
+   ============================================================ */
+
+/* ---------- 1440px и по-малко ---------- */
+@media (max-width: 1440px) {
+    :root {
+        --container-pad: 28px;
+        --bg-image-size: auto 82%;
+    }
+}
+
+/* ---------- 1366px и по-малко ---------- */
+@media (max-width: 1366px) {
+    :root {
+        --fs-4xl: 2.75rem;
+        --bg-image-size: auto 78%;
+    }
+    .hero-left {
+        max-width: 520px;
+    }
+}
+
+/* ---------- 1024px и по-малко (tablet landscape) ---------- */
+@media (max-width: 1024px) {
+    :root {
+        --fs-4xl: 2.25rem;
+        --fs-3xl: 1.875rem;
+        --fs-2xl: 1.5rem;
+        --bg-image-size: auto 68%;
+        --bg-image-position: right bottom;
+    }
+
+    .hero-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: var(--space-xl);
+        min-height: 460px;
+    }
+
+    .hero-right {
+        min-height: 380px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--space-md);
+    }
+
+    .service-card {
+        padding: var(--space-lg) var(--space-md);
+    }
+}
+
+/* ---------- 768px и по-малко (tablet portrait + mobile) ---------- */
+@media (max-width: 768px) {
+    :root {
+        --header-height: 64px;
+        --container-pad: 20px;
+        --fs-4xl: 2rem;
+        --fs-3xl: 1.625rem;
+        --fs-2xl: 1.375rem;
+        --bg-image-position: center bottom;
+        --bg-image-size: auto 55%;
+        --bg-image-opacity: 0.20;  /* фонът не доминира на мобилно */
+    }
+
+    .hero {
+        padding-block: var(--space-xl) var(--space-lg);
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: var(--space-lg);
+    }
+
+    .hero-left {
+        max-width: 100%;
+    }
+
+    .hero-right {
+        /* Скриваме празната дясна колона на мобилно */
+        display: none;
+    }
+
+    .services {
+        padding-block: var(--space-xl) var(--space-2xl);
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Mobile nav */
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        background-color: var(--color-surface);
+        border-bottom: 1px solid var(--color-border);
+        box-shadow: var(--shadow-md);
+        padding: var(--space-md) var(--container-pad);
+        z-index: var(--z-header);
+    }
+
+    .main-nav.is-open {
+        display: block;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .nav-link {
+        width: 100%;
+        justify-content: space-between;
+        padding: var(--space-md);
+        font-size: var(--fs-base);
+        border-radius: 0;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .submenu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: none;
+        border-radius: 0;
+        padding: 0 0 0 var(--space-md);
+        display: none;
+    }
+
+    .nav-item.has-submenu.is-open .submenu {
+        display: block;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ---------- 390px (iPhone 12/13/14) ---------- */
+@media (max-width: 390px) {
+    :root {
+        --container-pad: 16px;
+        --fs-4xl: 1.75rem;
+        --fs-2xl: 1.25rem;
+    }
+
+    .quick-calculator {
+        padding: var(--space-md);
+    }
+
+    .brand-name {
+        font-size: var(--fs-base);
+    }
+
+    .brand-logo {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* ---------- 375px (iPhone SE / older) ---------- */
+@media (max-width: 375px) {
+    :root {
+        --fs-4xl: 1.625rem;
+    }
+
+    .btn {
+        padding: var(--space-md);
+        font-size: var(--fs-sm);
+    }
+}
+
+/* ---------- Accessibility: prefers-reduced-motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}

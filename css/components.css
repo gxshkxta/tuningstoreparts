@@ -1,0 +1,661 @@
+/* ============================================================
+   TUNINGSTOREPARTS — COMPONENTS
+   ============================================================ */
+
+/* ---------- BRAND ---------- */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #26313d;
+    font-weight: 700;
+    font-size: 1.125rem;
+    text-decoration: none;
+}
+
+.brand:hover {
+    color: #2f4f6b;
+}
+
+.brand-logo {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+}
+
+.brand-name {
+    color: inherit;
+}
+
+/* ---------- NAV ---------- */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: #3d4854;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.15s, background-color 0.15s;
+    cursor: pointer;
+}
+
+.nav-link:hover {
+    color: #2f4f6b;
+    background-color: #e6ecf1;
+}
+
+.nav-link::after {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg) translateY(-2px);
+    opacity: 0.6;
+}
+
+/* ---------- SUBMENU ---------- */
+
+.submenu {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    min-width: 240px;
+    background-color: #ffffff;
+    border: 1px solid #dce1e5;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(38, 49, 61, 0.10);
+    padding: 8px;
+    list-style: none;
+    margin: 0;
+    z-index: 200;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+}
+
+.nav-item.has-submenu:hover .submenu,
+.nav-item.has-submenu:focus-within .submenu,
+.nav-item.has-submenu.is-open .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.submenu-link {
+    display: block;
+    padding: 10px 14px;
+    font-size: 0.9375rem;
+    color: #3d4854;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.submenu-link:hover {
+    background-color: #e6ecf1;
+    color: #2f4f6b;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.btn-primary {
+    background-color: #2f4f6b;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #243d54;
+    color: #ffffff;
+    box-shadow: 0 4px 16px rgba(38, 49, 61, 0.15);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #2f4f6b;
+    border-color: #c4ccd3;
+}
+
+.btn-outline:hover {
+    background-color: #e6ecf1;
+    color: #243d54;
+    border-color: #2f4f6b;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* ---------- QUICK CALCULATOR ---------- */
+
+.quick-calculator {
+    background-color: #ffffff;
+    border: 1px solid #dce1e5;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(38, 49, 61, 0.10);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.calc-title {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    color: #26313d;
+    margin: 0 0 4px;
+}
+
+.calc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.calc-field label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #6d7680;
+}
+
+.calc-field input,
+.calc-field select,
+.calc-field textarea {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 0.9375rem;
+    font-family: inherit;
+    color: #26313d;
+    background-color: #ffffff;
+    border: 1px solid #dce1e5;
+    border-radius: 8px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.calc-field input::placeholder,
+.calc-field textarea::placeholder {
+    color: #6d7680;
+    opacity: 0.8;
+}
+
+.calc-field input:focus,
+.calc-field select:focus,
+.calc-field textarea:focus {
+    outline: none;
+    border-color: #2f4f6b;
+    box-shadow: 0 0 0 3px rgba(47, 79, 107, 0.15);
+}
+
+/* Двуколонен ред в calculator */
+.calc-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* Checkbox grid */
+.calc-checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid #dce1e5;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    color: #3d4854;
+    transition: border-color 0.15s, background-color 0.15s;
+    white-space: nowrap;
+    min-height: 44px;
+    box-sizing: border-box;
+}
+
+.check-item input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #2f4f6b;
+    cursor: pointer;
+}
+
+.check-item:hover {
+    border-color: #2f4f6b;
+    background-color: #e6ecf1;
+}
+
+.check-item input {
+    accent-color: #2f4f6b;
+    cursor: pointer;
+}
+
+/* ---------- SERVICE CARDS ---------- */
+
+.service-card {
+    background-color: #ffffff;
+    border: 1px solid #dce1e5;
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(38, 49, 61, 0.06);
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.service-card:hover {
+    box-shadow: 0 4px 16px rgba(38, 49, 61, 0.10);
+    transform: translateY(-2px);
+}
+
+.service-card h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #26313d;
+    margin: 0;
+}
+
+.service-card p {
+    font-size: 0.9375rem;
+    color: #6d7680;
+    line-height: 1.55;
+    margin: 0;
+}
+
+.service-card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* ---------- MOBILE NAV TOGGLE ---------- */
+
+.nav-toggle {
+    display: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    align-items: center;
+    justify-content: center;
+    color: #26313d;
+    border: 1px solid #dce1e5;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.nav-toggle:hover {
+    background-color: #f7f9fa;
+}
+
+.nav-toggle-icon {
+    width: 20px;
+    height: 2px;
+    background-color: currentColor;
+    position: relative;
+    display: block;
+}
+
+.nav-toggle-icon::before,
+.nav-toggle-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: currentColor;
+}
+
+.nav-toggle-icon::before { top: -6px; }
+.nav-toggle-icon::after  { top: 6px;  }
+
+/* ---------- PRODUCT CARDS ---------- */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #dce1e5;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s, transform 0.2s;
+    text-decoration: none;
+    color: inherit;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 16px rgba(38, 49, 61, 0.10);
+    transform: translateY(-2px);
+}
+
+.product-image {
+    aspect-ratio: 4 / 3;
+    background-color: #f0f3f5;
+    background-image: linear-gradient(135deg, #eef1f3 0%, #dce1e5 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6d7680;
+    font-size: 0.875rem;
+    border-bottom: 1px solid #dce1e5;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.product-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #26313d;
+    margin: 0;
+    line-height: 1.35;
+}
+
+.product-meta {
+    font-size: 0.8125rem;
+    color: #6d7680;
+    margin: 0;
+}
+
+.product-price {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #2f4f6b;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.product-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background-color: #e6ecf1;
+    color: #2f4f6b;
+    align-self: flex-start;
+}
+
+/* ---------- FILTER BAR ---------- */
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+
+.filter-chip {
+    padding: 8px 14px;
+    border: 1px solid #dce1e5;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #3d4854;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s;
+}
+
+.filter-chip:hover {
+    border-color: #2f4f6b;
+    color: #2f4f6b;
+}
+
+.filter-chip.active {
+    background-color: #2f4f6b;
+    color: #ffffff;
+    border-color: #2f4f6b;
+}
+
+/* ---------- DETAIL PAGE ---------- */
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.detail-image {
+    aspect-ratio: 4 / 3;
+    background-color: #f0f3f5;
+    background-image: linear-gradient(135deg, #eef1f3 0%, #dce1e5 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6d7680;
+    font-size: 0.9375rem;
+    border: 1px solid #dce1e5;
+}
+
+.detail-info h1 {
+    font-size: 1.5rem;
+    margin: 8px 0;
+}
+
+.detail-specs {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 16px;
+    margin: 20px 0;
+    font-size: 0.9375rem;
+}
+
+.detail-specs dt {
+    color: #6d7680;
+    font-weight: 500;
+}
+
+.detail-specs dd {
+    color: #26313d;
+    margin: 0;
+}
+
+/* ---------- RESPONSIVE за calculator ---------- */
+
+@media (max-width: 900px) {
+    .calc-checkbox-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .calc-row {
+        grid-template-columns: 1fr;
+    }
+    .calc-checkbox-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .detail-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+/* ============================================================
+   NEON SIGN (горе вдясно, имитация на стара реклама)
+   ============================================================ */
+
+.hero-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding-top: 24px;
+    padding-right: 24px;
+    pointer-events: none;  /* за да не пречи на кликове извън буквите */
+}
+
+.neon-sign {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+    pointer-events: auto;
+    font-family: Calibri, Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.neon-line {
+    display: block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.25rem;
+    line-height: 1.15;
+    text-align: right;
+    color: #e8f4ff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: text-shadow 0.3s, color 0.3s;
+    /* Основен неонов glow */
+    text-shadow:
+        0 0 4px rgba(255, 255, 255, 0.9),
+        0 0 10px rgba(160, 220, 255, 0.8),
+        0 0 20px rgba(100, 180, 255, 0.7),
+        0 0 40px rgba(70, 150, 255, 0.5);
+    animation: neon-flicker 4s infinite;
+}
+
+.neon-line:hover,
+.neon-line:focus-visible {
+    color: #ffffff;
+    text-shadow:
+        0 0 6px rgba(255, 255, 255, 1),
+        0 0 14px rgba(180, 230, 255, 0.95),
+        0 0 26px rgba(120, 200, 255, 0.9),
+        0 0 50px rgba(80, 160, 255, 0.7);
+}
+
+/* Различни скорости / закъснения — имитира "счупена" реклама */
+.neon-line-1 { animation-delay: 0s;    animation-duration: 4s;   }
+.neon-line-2 { animation-delay: 0.7s;  animation-duration: 5.5s; }
+.neon-line-3 { animation-delay: 1.4s;  animation-duration: 3.8s; }
+.neon-line-4 { animation-delay: 2.1s;  animation-duration: 6.2s; }
+
+/* Само втората дума леко "трепти" по-често */
+.neon-line-2 {
+    animation-name: neon-flicker-hard;
+}
+
+@keyframes neon-flicker {
+    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        opacity: 1;
+        filter: brightness(1);
+    }
+    20%, 22%, 24%, 55% {
+        opacity: 0.72;
+        filter: brightness(0.85);
+    }
+    90% {
+        opacity: 0.9;
+        filter: brightness(0.95);
+    }
+}
+
+@keyframes neon-flicker-hard {
+    0%, 100% {
+        opacity: 1;
+        filter: brightness(1);
+    }
+    45% {
+        opacity: 0.5;
+        filter: brightness(0.6);
+    }
+    46% {
+        opacity: 1;
+        filter: brightness(1.1);
+    }
+    47% {
+        opacity: 0.3;
+        filter: brightness(0.5);
+    }
+    48% {
+        opacity: 1;
+    }
+}
+
+/* Намалена анимация → уважаваме предпочитанията на потребителя */
+@media (prefers-reduced-motion: reduce) {
+    .neon-line {
+        animation: none;
+    }
+}
+
+/* Mobile — скриваме неона */
+@media (max-width: 1024px) {
+    .hero-right {
+        display: none;
+    }
+}

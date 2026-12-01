@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Как работим в TuningStoreParts — процес стъпка по стъпка.">
+    <title>Как работим — TuningStoreParts</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="TuningStoreParts — начало">
+                <img src="assets/logo/logo.svg" alt="" class="brand-logo" width="36" height="36">
+                <span class="brand-name">TuningStoreParts</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Отвори меню" aria-expanded="false" aria-controls="mainNav">
+                <span class="nav-toggle-icon"></span>
+            </button>
+            <nav class="main-nav" id="mainNav" aria-label="Основна навигация">
+                <ul class="nav-list">
+                    <li class="nav-item has-submenu">
+                        <a href="buy-cars.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Изкупуване на коли</a>
+                        <ul class="submenu">
+                            <li><a href="calculator.html" class="submenu-link">Оценка на автомобил</a></li>
+                            <li><a href="calculator.html" class="submenu-link">Калкулатор</a></li>
+                            <li><a href="photo-estimate.html" class="submenu-link">Оценка по снимки</a></li>
+                            <li><a href="how-it-works.html" class="submenu-link">Как работи</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="parts.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Авточасти борса</a>
+                        <ul class="submenu">
+                            <li><a href="parts.html" class="submenu-link">Всички части</a></li>
+                            <li><a href="parts.html?cat=engines" class="submenu-link">Двигатели</a></li>
+                            <li><a href="parts.html?cat=transmissions" class="submenu-link">Скоростни кутии</a></li>
+                            <li><a href="parts.html?cat=body" class="submenu-link">Каросерия</a></li>
+                            <li><a href="parts.html?cat=suspension" class="submenu-link">Окачване</a></li>
+                            <li><a href="parts.html?cat=electronics" class="submenu-link">Електроника</a></li>
+                            <li><a href="parts.html?cat=interior" class="submenu-link">Интериор</a></li>
+                            <li><a href="parts.html?cat=other" class="submenu-link">Други</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="accessories.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Автоаксесоари</a>
+                        <ul class="submenu">
+                            <li><a href="accessories.html" class="submenu-link">Всички</a></li>
+                            <li><a href="accessories.html?cat=interior" class="submenu-link">Интериор</a></li>
+                            <li><a href="accessories.html?cat=exterior" class="submenu-link">Екстериор</a></li>
+                            <li><a href="accessories.html?cat=lighting" class="submenu-link">Осветление</a></li>
+                            <li><a href="accessories.html?cat=mats" class="submenu-link">Стелки</a></li>
+                            <li><a href="accessories.html?cat=other" class="submenu-link">Други</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="about.html" class="nav-link" aria-expanded="false" aria-haspopup="true">За нас</a>
+                        <ul class="submenu">
+                            <li><a href="about.html" class="submenu-link">За TuningStoreParts</a></li>
+                            <li><a href="how-it-works.html" class="submenu-link">Как работим</a></li>
+                            <li><a href="about.html" class="submenu-link">Рециклиране</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Контакти</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+
+        <section class="page-header">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Начало</a> · Как работим</p>
+                <h1 class="page-title">Как работим</h1>
+                <p class="page-lead">
+                    Прозрачен процес от първия контакт до финалната сделка. Ето как изкупуваме автомобили.
+                </p>
+            </div>
+        </section>
+
+        <section style="padding-bottom: 40px;">
+            <div class="container">
+
+                <!-- STEPS -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-bottom: 60px;">
+
+                    <article class="service-card">
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--color-accent); line-height: 1;">01</div>
+                        <h2>Изпращате данни</h2>
+                        <p>Попълвате калкулатора, изпращате снимки или ни се обаждате. Казвате марка, модел, година и състояние.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--color-accent); line-height: 1;">02</div>
+                        <h2>Получавате оценка</h2>
+                        <p>До 2 часа ви даваме ориентировъчна цена. Ако ви устройва — продължаваме. Ако не — без ангажимент.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--color-accent); line-height: 1;">03</div>
+                        <h2>Организираме транспорт</h2>
+                        <p>Ако автомобилът не се движи — идваме с платформа. Ако се движи — уточняваме място и час.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--color-accent); line-height: 1;">04</div>
+                        <h2>Финализираме на място</h2>
+                        <p>Проверяваме автомобила, потвърждаваме цената и изплащаме веднага. Без излишна документация.</p>
+                    </article>
+
+                </div>
+
+                <!-- CTA -->
+                <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+                    <h2 style="font-size: 1.5rem; margin-bottom: 16px;">Готови ли сте?</h2>
+                    <p style="color: var(--color-muted); margin-bottom: 24px;">
+                        Започнете с калкулатора или ни изпратете снимки.
+                    </p>
+                    <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+                        <a href="calculator.html" class="btn btn-primary">Към калкулатора</a>
+                        <a href="photo-estimate.html" class="btn btn-outline">Оценка по снимки</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> TuningStoreParts</span>
+            <span>Изкупуване · Авточасти · Аксесоари</span>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

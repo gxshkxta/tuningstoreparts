@@ -1,0 +1,738 @@
+{
+  "brands": [
+    {
+      "slug": "shtipki-za-vetrobrani",
+      "name": "Щипки за ветробрани",
+      "models": []
+    },
+    {
+      "slug": "wartburg",
+      "name": "Wartburg",
+      "models": []
+    },
+    {
+      "slug": "volvo",
+      "name": "Volvo",
+      "models": [
+        { "name": "AUTOBUS / FL / FE / FH / NH / SH / FM", "count": 6 },
+        { "name": "460 / 440 / 740 / 760 / 940 / 960", "count": 8 },
+        { "name": "C40", "count": 2 },
+        { "name": "S40", "count": 4 },
+        { "name": "S60", "count": 6 },
+        { "name": "S70 / S80", "count": 5 },
+        { "name": "S90 / C30", "count": 3 },
+        { "name": "F10 / F12 / F16", "count": 2 },
+        { "name": "V40 / V50", "count": 6 },
+        { "name": "V60 / V70", "count": 9 },
+        { "name": "V850 / V90", "count": 4 },
+        { "name": "XC40", "count": 2 },
+        { "name": "XC60", "count": 4 },
+        { "name": "XC70", "count": 4 },
+        { "name": "XC90", "count": 4 }
+      ]
+    },
+    {
+      "slug": "volkswagen",
+      "name": "Volkswagen",
+      "models": [
+        { "name": "AMAROK", "count": 5 },
+        { "name": "BORA / BEETLE", "count": 4 },
+        { "name": "CADDY", "count": 4 },
+        { "name": "CORRADO / CRAFTER / FOX", "count": 5 },
+        { "name": "GOLF 2", "count": 8 },
+        { "name": "GOLF 3 / VENTO", "count": 3 },
+        { "name": "GOLF 4", "count": 3 },
+        { "name": "GOLF 5", "count": 5 },
+        { "name": "GOLF 5 PLUS", "count": 2 },
+        { "name": "GOLF 6", "count": 6 },
+        { "name": "GOLF 7", "count": 5 },
+        { "name": "GOLF 8", "count": 3 },
+        { "name": "GOLF SPORTSVAN", "count": 2 },
+        { "name": "ID.3 / ID.4 / ID.5 / ID.7", "count": 8 },
+        { "name": "JETTA", "count": 8 },
+        { "name": "LUPO / LT", "count": 3 },
+        { "name": "MULTIVAN", "count": 1 },
+        { "name": "PASSAT (1988-1996)", "count": 5 },
+        { "name": "PASSAT (1997-2004)", "count": 3 },
+        { "name": "PASSAT (2005+)", "count": 11 },
+        { "name": "POLO (1994-2001)", "count": 7 },
+        { "name": "POLO (2001+)", "count": 8 },
+        { "name": "POLO (2017+)", "count": 2 },
+        { "name": "SHARAN", "count": 5 },
+        { "name": "TAIGO", "count": 2 },
+        { "name": "TAYRON", "count": 2 },
+        { "name": "TIGUAN", "count": 9 },
+        { "name": "TOUAREG", "count": 6 },
+        { "name": "TOURAN", "count": 4 },
+        { "name": "TRANSPORTER / CARAVELLE", "count": 7 },
+        { "name": "T-CROSS", "count": 2 },
+        { "name": "T-ROC", "count": 4 },
+        { "name": "UP", "count": 2 }
+      ]
+    },
+    {
+      "slug": "toyota",
+      "name": "Toyota",
+      "models": [
+        { "name": "AURIS", "count": 6 },
+        { "name": "AVENSIS", "count": 11 },
+        { "name": "AYGO", "count": 5 },
+        { "name": "CAMRY", "count": 8 },
+        { "name": "CARINA", "count": 5 },
+        { "name": "COROLLA (1983-1997)", "count": 9 },
+        { "name": "COROLLA (1997-2002)", "count": 4 },
+        { "name": "COROLLA (2002-2013)", "count": 9 },
+        { "name": "COROLLA (2013+)", "count": 8 },
+        { "name": "COROLLA VERSO", "count": 4 },
+        { "name": "C-HR", "count": 6 },
+        { "name": "DYNA / PASEO / SIENNA", "count": 5 },
+        { "name": "IQ / HIACE FURGON", "count": 3 },
+        { "name": "FJ CRUISER / TUNDRA STEP SIDE", "count": 2 },
+        { "name": "HILUX (1989-2005)", "count": 5 },
+        { "name": "HILUX (2005+)", "count": 6 },
+        { "name": "HIGHLANDER", "count": 6 },
+        { "name": "LAND CRUISER", "count": 17 },
+        { "name": "MATRIX", "count": 1 },
+        { "name": "PICNIC / PREVIA / PROACE", "count": 7 },
+        { "name": "PRIUS", "count": 10 },
+        { "name": "RAV4 (1994-2005)", "count": 5 },
+        { "name": "RAV4 (2005+)", "count": 8 },
+        { "name": "STARLET", "count": 3 },
+        { "name": "URBAN CRUISER", "count": 2 },
+        { "name": "VERSO / VERSO S / YARIS VERSO", "count": 6 },
+        { "name": "YARIS (1999-2005)", "count": 7 },
+        { "name": "YARIS (2005+)", "count": 10 },
+        { "name": "4RUNNER", "count": 0 }
+      ]
+    },
+    { "slug": "tavria", "name": "Tavria", "models": [] },
+    { "slug": "tata", "name": "Tata", "models": [] },
+    {
+      "slug": "suzuki",
+      "name": "Suzuki",
+      "models": [
+        { "name": "ALTO", "count": 3 },
+        { "name": "BALENO", "count": 3 },
+        { "name": "CARRY / CELERIO", "count": 3 },
+        { "name": "IGNIS", "count": 4 },
+        { "name": "JIMNY / KIZASHI", "count": 6 },
+        { "name": "LIANA / MARUTI", "count": 4 },
+        { "name": "SWIFT", "count": 13 },
+        { "name": "SX4", "count": 5 },
+        { "name": "S-CROSS", "count": 2 },
+        { "name": "SPLASH / SAMURAI", "count": 3 },
+        { "name": "VITARA", "count": 5 },
+        { "name": "GRAND VITARA", "count": 7 },
+        { "name": "WAGON R", "count": 3 }
+      ]
+    },
+    {
+      "slug": "subaru",
+      "name": "Subaru",
+      "models": [
+        { "name": "FORESTER", "count": 8 },
+        { "name": "IMPREZA", "count": 4 },
+        { "name": "LIBERO", "count": 3 },
+        { "name": "LEGACY", "count": 2 },
+        { "name": "OUTBACK", "count": 6 },
+        { "name": "TRIBECA", "count": 2 },
+        { "name": "JUSTY", "count": 7 },
+        { "name": "WRX", "count": 1 },
+        { "name": "XV", "count": 4 }
+      ]
+    },
+    {
+      "slug": "ssangyong",
+      "name": "Ssangyong",
+      "models": [
+        { "name": "ACTYON", "count": 3 },
+        { "name": "KORANDO", "count": 5 },
+        { "name": "KYRON", "count": 2 },
+        { "name": "MUSSO", "count": 2 },
+        { "name": "RODIUS / REXTON", "count": 7 },
+        { "name": "TIVOLI / XLV", "count": 2 }
+      ]
+    },
+    {
+      "slug": "skoda",
+      "name": "Skoda",
+      "models": [
+        { "name": "CITIGO", "count": 2 },
+        { "name": "ELROQ", "count": 2 },
+        { "name": "EPIQ", "count": 2 },
+        { "name": "FABIA", "count": 11 },
+        { "name": "FELICIA / FAVORIT / FORMAN", "count": 4 },
+        { "name": "OCTAVIA", "count": 13 },
+        { "name": "ROOMSTER", "count": 2 },
+        { "name": "RAPID", "count": 3 },
+        { "name": "SCALA", "count": 2 },
+        { "name": "SUPERB", "count": 10 },
+        { "name": "KAMIQ", "count": 2 },
+        { "name": "KAROQ", "count": 2 },
+        { "name": "KODIAQ", "count": 4 },
+        { "name": "YETI", "count": 2 }
+      ]
+    },
+    { "slug": "smart", "name": "Smart", "models": [] },
+    {
+      "slug": "seat",
+      "name": "Seat",
+      "models": [
+        { "name": "ALHAMBRA", "count": 5 },
+        { "name": "ALTEA", "count": 2 },
+        { "name": "ARONA", "count": 2 },
+        { "name": "AROSA / ATECA", "count": 3 },
+        { "name": "CORDOBA / INCA", "count": 6 },
+        { "name": "CUPRA FORMENTOR", "count": 2 },
+        { "name": "EXEO", "count": 3 },
+        { "name": "IBIZA (1984-2002)", "count": 8 },
+        { "name": "IBIZA (2002-2008)", "count": 3 },
+        { "name": "IBIZA (2008+)", "count": 7 },
+        { "name": "LEON", "count": 12 },
+        { "name": "MARBELLA / MII", "count": 3 },
+        { "name": "TARRACO", "count": 2 },
+        { "name": "TOLEDO", "count": 8 }
+      ]
+    },
+    { "slug": "scania", "name": "Scania", "models": [] },
+    {
+      "slug": "saab",
+      "name": "Saab",
+      "models": [
+        { "name": "9000", "count": 3 },
+        { "name": "9-3 / 900", "count": 6 },
+        { "name": "9-5", "count": 2 }
+      ]
+    },
+    {
+      "slug": "rover",
+      "name": "Rover",
+      "models": [
+        { "name": "45 / 75", "count": 5 },
+        { "name": "25 / 200", "count": 6 },
+        { "name": "400 / 600", "count": 3 }
+      ]
+    },
+    {
+      "slug": "renault",
+      "name": "Renault",
+      "models": [
+        { "name": "4 E-TECH", "count": 2 },
+        { "name": "ARKANA", "count": 2 },
+        { "name": "AUSTRAL", "count": 2 },
+        { "name": "ESPACE (1991-2002)", "count": 5 },
+        { "name": "ESPACE (2002+)", "count": 4 },
+        { "name": "EXPRESS VAN", "count": 1 },
+        { "name": "CLIO (1991-2005)", "count": 5 },
+        { "name": "CLIO (2005+)", "count": 10 },
+        { "name": "FLUENCE", "count": 2 },
+        { "name": "CAPTUR", "count": 4 },
+        { "name": "GAMMA", "count": 3 },
+        { "name": "KANGOO", "count": 4 },
+        { "name": "KADJAR", "count": 2 },
+        { "name": "KOLEOS", "count": 4 },
+        { "name": "LAGUNA", "count": 8 },
+        { "name": "LATITUDE", "count": 2 },
+        { "name": "MEGANE (1991-2008)", "count": 9 },
+        { "name": "MEGANE (2008+)", "count": 10 },
+        { "name": "MASTER / MODUS", "count": 8 },
+        { "name": "MIDLUM / MANAGER / MAXITY / PREMIUM / KERAX", "count": 2 },
+        { "name": "MAGNUM / MAJOR / MESSENGER", "count": 4 },
+        { "name": "R5 / R19 / R21 / R25 / NEVADA / CHAMADE", "count": 7 },
+        { "name": "SCENIC (1991-2009)", "count": 4 },
+        { "name": "SCENIC (2009+)", "count": 5 },
+        { "name": "SAFRAN / VEL SATIS", "count": 3 },
+        { "name": "THALIA", "count": 3 },
+        { "name": "TRAFIC", "count": 7 },
+        { "name": "TWINGO", "count": 4 },
+        { "name": "TALISMAN", "count": 3 },
+        { "name": "ZOE", "count": 2 }
+      ]
+    },
+    { "slug": "porsche", "name": "Porsche", "models": [] },
+    { "slug": "pontiac", "name": "Pontiac", "models": [] },
+    { "slug": "polonez", "name": "Polonez", "models": [] },
+    { "slug": "plymouth", "name": "Plymouth", "models": [] },
+    {
+      "slug": "peugeot",
+      "name": "Peugeot",
+      "models": [
+        { "name": "106 / 107 / 1007", "count": 5 },
+        { "name": "205 / 206", "count": 6 },
+        { "name": "207", "count": 4 },
+        { "name": "208 / 2008", "count": 9 },
+        { "name": "301 / 305 / 306", "count": 5 },
+        { "name": "307", "count": 4 },
+        { "name": "308", "count": 11 },
+        { "name": "3008", "count": 6 },
+        { "name": "405 / 406 / 408", "count": 7 },
+        { "name": "407 / 4007", "count": 5 },
+        { "name": "508", "count": 3 },
+        { "name": "5008", "count": 6 },
+        { "name": "605 / 607", "count": 2 },
+        { "name": "806 / 807", "count": 3 },
+        { "name": "EXPERT / TRAVELLER", "count": 3 },
+        { "name": "BOXER", "count": 4 },
+        { "name": "BIPPER / J-5", "count": 2 },
+        { "name": "PARTNER", "count": 4 },
+        { "name": "RIFTER", "count": 2 },
+        { "name": "ION", "count": 0 }
+      ]
+    },
+    {
+      "slug": "opel",
+      "name": "Opel",
+      "models": [
+        { "name": "AGILA / ANTARA / ADAM", "count": 7 },
+        { "name": "ASTRA F (1991-1999)", "count": 4 },
+        { "name": "ASTRA G (1998-2004)", "count": 6 },
+        { "name": "ASTRA H (2004-2009)", "count": 5 },
+        { "name": "ASTRA J (2009-2015)", "count": 5 },
+        { "name": "ASTRA K (2015+)", "count": 3 },
+        { "name": "CAMPO / COMBO", "count": 7 },
+        { "name": "CORSA B / C (1991-2005)", "count": 7 },
+        { "name": "CORSA (2006+)", "count": 7 },
+        { "name": "CROSSLAND", "count": 2 },
+        { "name": "GRANDLAND", "count": 4 },
+        { "name": "FRONTERA", "count": 6 },
+        { "name": "INSIGNIA", "count": 8 },
+        { "name": "KARL", "count": 2 },
+        { "name": "MERIVA", "count": 4 },
+        { "name": "MOVANO / MONTEREY", "count": 5 },
+        { "name": "MOKKA", "count": 5 },
+        { "name": "OMEGA / TIGRA", "count": 4 },
+        { "name": "REKORD / COMMODORE / SENATOR", "count": 1 },
+        { "name": "SIGNUM / SINTRA", "count": 3 },
+        { "name": "VECTRA (1988-2002)", "count": 7 },
+        { "name": "VECTRA (2002-2008)", "count": 4 },
+        { "name": "VIVARO", "count": 6 },
+        { "name": "ZAFIRA", "count": 7 }
+      ]
+    },
+    { "slug": "omoda", "name": "Omoda", "models": [] },
+    {
+      "slug": "nissan",
+      "name": "Nissan",
+      "models": [
+        { "name": "ALMERA", "count": 9 },
+        { "name": "ALMERA TINO / CUBE", "count": 4 },
+        { "name": "ARIYA", "count": 2 },
+        { "name": "ARMADA", "count": 2 },
+        { "name": "ATLEON / CABSTAR / PRIMASTAR / INTERSTAR / KUBISTAR", "count": 7 },
+        { "name": "BLUEBIRD", "count": 1 },
+        { "name": "JUKE", "count": 4 },
+        { "name": "LEAF", "count": 4 },
+        { "name": "MAXIMA", "count": 3 },
+        { "name": "MICRA", "count": 9 },
+        { "name": "MURANO", "count": 4 },
+        { "name": "NAVARA", "count": 7 },
+        { "name": "NOTE", "count": 4 },
+        { "name": "NV200 / QUEST / SERENA / VANETE", "count": 6 },
+        { "name": "PATROL", "count": 6 },
+        { "name": "PATHFINDER", "count": 2 },
+        { "name": "PICKUP", "count": 1 },
+        { "name": "PRIMERA", "count": 8 },
+        { "name": "PULSAR", "count": 2 },
+        { "name": "SUNNY", "count": 6 },
+        { "name": "TERRANO", "count": 3 },
+        { "name": "TIIDA", "count": 3 },
+        { "name": "QASHQAI", "count": 8 },
+        { "name": "X-TRAIL", "count": 8 }
+      ]
+    },
+    {
+      "slug": "mitsubishi",
+      "name": "Mitsubishi",
+      "models": [
+        { "name": "ASX / CARISMA", "count": 6 },
+        { "name": "COLT", "count": 8 },
+        { "name": "CANTER / ENDEAVOR", "count": 4 },
+        { "name": "ECLIPSE", "count": 2 },
+        { "name": "GALANT", "count": 6 },
+        { "name": "GRANDIS", "count": 4 },
+        { "name": "I-MIEV", "count": 1 },
+        { "name": "L-200 / L-300", "count": 9 },
+        { "name": "LANCER", "count": 9 },
+        { "name": "OUTLANDER", "count": 8 },
+        { "name": "PAJERO", "count": 5 },
+        { "name": "PAJERO SPORT", "count": 4 },
+        { "name": "SIGMA", "count": 1 },
+        { "name": "PAJERO PININ", "count": 3 },
+        { "name": "SPACE RUNNER / SPACE WAGON", "count": 5 },
+        { "name": "SPACE STAR", "count": 4 }
+      ]
+    },
+    { "slug": "mini", "name": "Mini", "models": [] },
+    { "slug": "mg", "name": "Mg", "models": [] },
+    {
+      "slug": "mercedes",
+      "name": "Mercedes",
+      "models": [
+        { "name": "A-CLASS / B-CLASS", "count": 17 },
+        { "name": "C-CLASS (1991-2007) W202 / W203", "count": 7 },
+        { "name": "C-CLASS (2007+) W204 / W205 / W206", "count": 9 },
+        { "name": "E-CLASS (1982-2003) E190 / W124 / W201 / W210", "count": 11 },
+        { "name": "E-CLASS (2003-2016) W211 / W212", "count": 7 },
+        { "name": "E-CLASS (2016+) W213 / W214", "count": 5 },
+        { "name": "S-CLASS (1976-2005) W123 / W126 / W140 / W220", "count": 8 },
+        { "name": "S-CLASS (2005+) W221 / W222 / W223", "count": 9 },
+        { "name": "ML W163 / W164 / W166", "count": 7 },
+        { "name": "GL / GLS / GLK", "count": 7 },
+        { "name": "GLA / GLC / GLE", "count": 20 },
+        { "name": "G-CLASS / R-CLASS", "count": 7 },
+        { "name": "ACTROS / ATEGO / AXOR / 1838", "count": 8 },
+        { "name": "VITO / VIANO / VANEO / VARIO / 814", "count": 8 },
+        { "name": "SPRINTER", "count": 9 },
+        { "name": "CITAN / MB-100 / 207 / 410", "count": 6 },
+        { "name": "GLB", "count": 4 },
+        { "name": "X-CLASS", "count": 2 }
+      ]
+    },
+    {
+      "slug": "mazda",
+      "name": "Mazda",
+      "models": [
+        { "name": "2", "count": 10 },
+        { "name": "3", "count": 12 },
+        { "name": "5", "count": 2 },
+        { "name": "6", "count": 11 },
+        { "name": "121", "count": 3 },
+        { "name": "323", "count": 9 },
+        { "name": "626", "count": 8 },
+        { "name": "BT / BUS / DEMIO", "count": 5 },
+        { "name": "CX", "count": 13 },
+        { "name": "MX-30", "count": 1 },
+        { "name": "PREMACY / MPV / TRIBUTE", "count": 7 }
+      ]
+    },
+    { "slug": "maxus", "name": "Maxus", "models": [] },
+    { "slug": "man", "name": "Man", "models": [] },
+    { "slug": "maserati", "name": "Maserati", "models": [] },
+    {
+      "slug": "lexus",
+      "name": "Lexus",
+      "models": [
+        { "name": "CT / NX", "count": 6 },
+        { "name": "ES", "count": 2 },
+        { "name": "GS / GX", "count": 7 },
+        { "name": "IS / LS", "count": 8 },
+        { "name": "RX", "count": 8 },
+        { "name": "UX", "count": 2 }
+      ]
+    },
+    {
+      "slug": "land-rover",
+      "name": "Land Rover",
+      "models": [
+        { "name": "DISCOVERY (1990-2009)", "count": 6 },
+        { "name": "DISCOVERY (2009+)", "count": 4 },
+        { "name": "DISCOVERY SPORT", "count": 2 },
+        { "name": "DEFENDER", "count": 2 },
+        { "name": "FREELANDER", "count": 5 },
+        { "name": "RANGE ROVER", "count": 8 },
+        { "name": "RANGE ROVER EVOQUE", "count": 3 },
+        { "name": "RANGE ROVER SPORT", "count": 4 },
+        { "name": "RANGE ROVER VOGUE", "count": 2 },
+        { "name": "VELAR", "count": 2 }
+      ]
+    },
+    {
+      "slug": "lancia",
+      "name": "Lancia",
+      "models": [
+        { "name": "DELTA / DEDRA / PHEDRA", "count": 5 },
+        { "name": "KAPPA / THEMA / MUSA", "count": 7 },
+        { "name": "LYBRA / VOYAGER / ZETA", "count": 4 },
+        { "name": "Y / YPSILON", "count": 5 }
+      ]
+    },
+    {
+      "slug": "lada",
+      "name": "Lada",
+      "models": [
+        { "name": "2101 / 2105 / 2106 / 2107", "count": 5 },
+        { "name": "2110 / 2111 / SAMARA", "count": 6 },
+        { "name": "NIVA", "count": 3 }
+      ]
+    },
+    {
+      "slug": "kia",
+      "name": "Kia",
+      "models": [
+        { "name": "CARNIVAL", "count": 3 },
+        { "name": "CARENS", "count": 6 },
+        { "name": "CEED", "count": 13 },
+        { "name": "CERATO / CLARUS / JOICE", "count": 3 },
+        { "name": "EV2 / EV3 / EV4 / EV5 / EV6", "count": 10 },
+        { "name": "K4", "count": 3 },
+        { "name": "K2500 / K2700 / PRIDE / PREGIO", "count": 5 },
+        { "name": "MAGENTIS", "count": 3 },
+        { "name": "NIRO / VENGA", "count": 6 },
+        { "name": "OPIRUS / SPECTRA / SEPHIA", "count": 5 },
+        { "name": "OPTIMA", "count": 4 },
+        { "name": "PICANTO", "count": 7 },
+        { "name": "RIO", "count": 11 },
+        { "name": "SORENTO", "count": 8 },
+        { "name": "SOUL", "count": 4 },
+        { "name": "SPECTRA / RETONA", "count": 1 },
+        { "name": "SPORTAGE", "count": 11 },
+        { "name": "STINGER", "count": 2 },
+        { "name": "STONIC", "count": 2 }
+      ]
+    },
+    {
+      "slug": "jeep",
+      "name": "Jeep",
+      "models": [
+        { "name": "AVENGER", "count": 2 },
+        { "name": "CHEROKEE / LIBERTY", "count": 10 },
+        { "name": "COMMANDER / COMPASS", "count": 7 },
+        { "name": "GRAND CHEROKEE", "count": 10 },
+        { "name": "RENEGADE / PATRIOT", "count": 4 },
+        { "name": "WRANGLER", "count": 5 }
+      ]
+    },
+    { "slug": "jaguar", "name": "Jaguar", "models": [] },
+    { "slug": "iveco", "name": "Iveco", "models": [] },
+    { "slug": "isuzu", "name": "Isuzu", "models": [] },
+    { "slug": "infiniti", "name": "Infiniti", "models": [] },
+    {
+      "slug": "hyundai",
+      "name": "Hyundai",
+      "models": [
+        { "name": "ACCENT", "count": 9 },
+        { "name": "ATOS / EXCEL", "count": 5 },
+        { "name": "BAYON", "count": 2 },
+        { "name": "ELANTRA", "count": 10 },
+        { "name": "GALLOPER / GETZ / GRANDEUR", "count": 6 },
+        { "name": "H1 / H100 / H200 / H300", "count": 7 },
+        { "name": "I10", "count": 6 },
+        { "name": "i20", "count": 8 },
+        { "name": "i30", "count": 12 },
+        { "name": "i40", "count": 3 },
+        { "name": "INSTER", "count": 2 },
+        { "name": "iX20 / iX35", "count": 4 },
+        { "name": "IONIQ", "count": 4 },
+        { "name": "KONA", "count": 4 },
+        { "name": "MATRIX / TERRACAN / TRAJET", "count": 6 },
+        { "name": "SANTA FE", "count": 10 },
+        { "name": "SONATA", "count": 6 },
+        { "name": "TUCSON", "count": 6 },
+        { "name": "VELOSTER / PONY", "count": 6 }
+      ]
+    },
+    { "slug": "hummer", "name": "Hummer", "models": [] },
+    {
+      "slug": "honda",
+      "name": "Honda",
+      "models": [
+        { "name": "ACCORD (1986-2003)", "count": 10 },
+        { "name": "ACCORD (2003+)", "count": 8 },
+        { "name": "CIVIC (1988-2001)", "count": 10 },
+        { "name": "CIVIC (2001-2006)", "count": 6 },
+        { "name": "CIVIC (2006+)", "count": 14 },
+        { "name": "CITY / ELEMENT", "count": 5 },
+        { "name": "CR-V", "count": 10 },
+        { "name": "CR-X / CR-Z / CONCERTO", "count": 3 },
+        { "name": "FR-V / HR-V / ZR-V", "count": 10 },
+        { "name": "JAZZ", "count": 8 },
+        { "name": "PRELUDE / PASSPORT / ODYSSEY", "count": 3 },
+        { "name": "SHUTTLE / STREAM / LOGO", "count": 4 }
+      ]
+    },
+    { "slug": "great-wall", "name": "Great Wall", "models": [] },
+    {
+      "slug": "ford",
+      "name": "Ford",
+      "models": [
+        { "name": "AEROSTAR / ECONOVAN / ESCAPE / MAVERICK", "count": 11 },
+        { "name": "B-MAX / C-MAX", "count": 5 },
+        { "name": "ECOSPORT / EDGE", "count": 4 },
+        { "name": "ESCORT / EXPLORER / EXPEDITION / ORION", "count": 17 },
+        { "name": "F-MAX", "count": 1 },
+        { "name": "FUSION / F-150 / F-550", "count": 12 },
+        { "name": "FIESTA", "count": 18 },
+        { "name": "FOCUS / FOCUS C-MAX", "count": 18 },
+        { "name": "GALAXY", "count": 7 },
+        { "name": "KUGA / KA", "count": 9 },
+        { "name": "MONDEO", "count": 17 },
+        { "name": "PUMA / RANGER", "count": 13 },
+        { "name": "SIERRA / SCORPIO / WINDSTAR / TAURUS", "count": 7 },
+        { "name": "S-MAX", "count": 6 },
+        { "name": "TRANSIT / TOURNEO / CUSTOM / COURIER", "count": 17 }
+      ]
+    },
+    {
+      "slug": "fiat",
+      "name": "Fiat",
+      "models": [
+        { "name": "126 / 500 / 600", "count": 12 },
+        { "name": "ARGENTA", "count": 1 },
+        { "name": "BRAVO / BRAVA / MAREA", "count": 9 },
+        { "name": "CINQUECENTO / CROMA", "count": 5 },
+        { "name": "DUCATO / DOBLO", "count": 11 },
+        { "name": "FIORINO / FREEMONT / FULLBACK / QUBO", "count": 5 },
+        { "name": "IDEA / LINEA / MULTIPLA", "count": 5 },
+        { "name": "PALIO / ALBEA / SIENA", "count": 4 },
+        { "name": "PANDA / GRANDE PANDA", "count": 7 },
+        { "name": "PUNTO", "count": 9 },
+        { "name": "STILO / SEDICI / STRADA", "count": 7 },
+        { "name": "SCUDO / SIECENTO", "count": 4 },
+        { "name": "TIPO / TEMPRA / TALENTO", "count": 9 },
+        { "name": "ULYSSE / UNO", "count": 4 }
+      ]
+    },
+    { "slug": "dongfeng", "name": "Dongfeng", "models": [] },
+    {
+      "slug": "dodge",
+      "name": "Dodge",
+      "models": [
+        { "name": "AVENGER / CALIBER / CARAVAN", "count": 6 },
+        { "name": "DURANGO / JOURNEY / STRATUS", "count": 7 },
+        { "name": "NITRO / MAGNUM", "count": 4 },
+        { "name": "RAM", "count": 7 }
+      ]
+    },
+    {
+      "slug": "daihatsu",
+      "name": "Daihatsu",
+      "models": [
+        { "name": "APLAUSE / CHARADE", "count": 5 },
+        { "name": "COURE", "count": 3 },
+        { "name": "FEROZA / TERIOS", "count": 4 },
+        { "name": "MATERIA / MOVE / YRV", "count": 6 },
+        { "name": "SIRION", "count": 4 }
+      ]
+    },
+    { "slug": "daf", "name": "Daf", "models": [] },
+    {
+      "slug": "daewoo",
+      "name": "Daewoo",
+      "models": [
+        { "name": "ESPERO / LEGANCA / TICO", "count": 5 },
+        { "name": "MATIZ / MUSSO", "count": 4 },
+        { "name": "NEXIA / NUBIRA", "count": 8 },
+        { "name": "LANOS / KALOS / TACUMA", "count": 7 }
+      ]
+    },
+    {
+      "slug": "dacia",
+      "name": "Dacia",
+      "models": [
+        { "name": "BIGSTER", "count": 2 },
+        { "name": "DACIA (ДО 1993)", "count": 1 },
+        { "name": "DOKKER", "count": 1 },
+        { "name": "DUSTER", "count": 7 },
+        { "name": "JOGGER", "count": 2 },
+        { "name": "LODGY", "count": 2 },
+        { "name": "LOGAN", "count": 8 },
+        { "name": "SANDERO / STEPWAY", "count": 6 },
+        { "name": "SPRING", "count": 2 }
+      ]
+    },
+    {
+      "slug": "citroen",
+      "name": "Citroen",
+      "models": [
+        { "name": "AX / BX / ZX / XM", "count": 8 },
+        { "name": "BERLINGO", "count": 5 },
+        { "name": "C-CROSSER / C-ELYSEE", "count": 4 },
+        { "name": "C1", "count": 3 },
+        { "name": "C2", "count": 1 },
+        { "name": "C3", "count": 13 },
+        { "name": "C4", "count": 16 },
+        { "name": "C5", "count": 10 },
+        { "name": "C8", "count": 2 },
+        { "name": "C15 PICKUP", "count": 1 },
+        { "name": "DS3 / DS4 / DS5", "count": 8 },
+        { "name": "DS7", "count": 2 },
+        { "name": "JUMPER / JUMPY / EVASION", "count": 8 },
+        { "name": "SAXO", "count": 3 },
+        { "name": "XSARA", "count": 4 },
+        { "name": "XANTIA", "count": 2 }
+      ]
+    },
+    {
+      "slug": "chrysler",
+      "name": "Chrysler",
+      "models": [
+        { "name": "300C / 300M / PT CRUISER", "count": 5 },
+        { "name": "STRATUS / SEBRING / PACIFICA", "count": 3 },
+        { "name": "VOYAGER", "count": 5 }
+      ]
+    },
+    {
+      "slug": "chevrolet",
+      "name": "Chevrolet",
+      "models": [
+        { "name": "AVEO / KALOS", "count": 9 },
+        { "name": "ASTRO", "count": 1 },
+        { "name": "AVALANCHE / EPICA / EVANDA", "count": 5 },
+        { "name": "CAPTIVA / CRUZE", "count": 7 },
+        { "name": "LACETTI", "count": 4 },
+        { "name": "NIVA / SILVERADO / REZZO / TACUMA", "count": 5 },
+        { "name": "ORLANDO / MALIBU / TRAILBLAZER", "count": 6 },
+        { "name": "SPARK", "count": 4 },
+        { "name": "TRAX / VOLT / VENTURE / TRANS SPORT / LUMINA", "count": 5 }
+      ]
+    },
+    { "slug": "chery", "name": "Chery", "models": [] },
+    { "slug": "cadillac", "name": "Cadillac", "models": [] },
+    { "slug": "byd", "name": "Byd", "models": [] },
+    {
+      "slug": "bmw",
+      "name": "Bmw",
+      "models": [
+        { "name": "1 Серия E87 F20", "count": 9 },
+        { "name": "2 Серия F45 / F46 / U06", "count": 6 },
+        { "name": "3 Серия до 2005г. E30 / E36 / E46", "count": 12 },
+        { "name": "3 серия след 2005г. E90 / E91 / F30 / F31 / G20 / G21", "count": 11 },
+        { "name": "5 Серия до 2003 E28 / E34 / E39", "count": 6 },
+        { "name": "5 Серия след 2003 E60 / E61 / F10 / F11 / G30 / G31", "count": 13 },
+        { "name": "7 Серия Ε32 / E38 / Ε65 / F01 / G11 / G12", "count": 12 },
+        { "name": "X1 E84 / F48 / U11 / iX1", "count": 6 },
+        { "name": "X2 F39", "count": 4 },
+        { "name": "X3 E83 / F25 / G01 / iX3", "count": 11 },
+        { "name": "X4 F26 / G02", "count": 4 },
+        { "name": "X5 E53 / E70 / F15 / G05", "count": 8 },
+        { "name": "X6 E71 / G06", "count": 6 },
+        { "name": "X7 G07", "count": 2 }
+      ]
+    },
+    {
+      "slug": "audi",
+      "name": "Audi",
+      "models": [
+        { "name": "A1", "count": 6 },
+        { "name": "A2", "count": 2 },
+        { "name": "A3", "count": 15 },
+        { "name": "A4", "count": 14 },
+        { "name": "A5", "count": 3 },
+        { "name": "A6", "count": 22 },
+        { "name": "A8", "count": 5 },
+        { "name": "E-TRON", "count": 6 },
+        { "name": "Q2", "count": 2 },
+        { "name": "Q3", "count": 10 },
+        { "name": "Q5", "count": 6 },
+        { "name": "Q6", "count": 4 },
+        { "name": "Q7", "count": 6 },
+        { "name": "80", "count": 4 },
+        { "name": "100", "count": 4 }
+      ]
+    },
+    {
+      "slug": "alfa-romeo",
+      "name": "Alfa Romeo",
+      "models": [
+        { "name": "33 / 75", "count": 2 },
+        { "name": "145 / 146 / 147", "count": 5 },
+        { "name": "155 / 156 / 159", "count": 4 },
+        { "name": "164 / 166 / GIULIETTA", "count": 4 },
+        { "name": "GIULIA", "count": 2 },
+        { "name": "JUNIOR", "count": 2 },
+        { "name": "STELVIO", "count": 2 },
+        { "name": "TONALE", "count": 2 }
+      ]
+    }
+  ]
+}

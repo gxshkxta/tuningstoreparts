@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Изпратете снимки и получете оценка на вашия автомобил.">
+    <title>Оценка по снимки — TuningStoreParts</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="TuningStoreParts — начало">
+                <img src="assets/logo/logo.svg" alt="" class="brand-logo" width="36" height="36">
+                <span class="brand-name">TuningStoreParts</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Отвори меню" aria-expanded="false" aria-controls="mainNav">
+                <span class="nav-toggle-icon"></span>
+            </button>
+            <nav class="main-nav" id="mainNav" aria-label="Основна навигация">
+                <ul class="nav-list">
+                    <li class="nav-item has-submenu">
+                        <a href="buy-cars.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Изкупуване на коли</a>
+                        <ul class="submenu">
+                            <li><a href="calculator.html" class="submenu-link">Оценка на автомобил</a></li>
+                            <li><a href="calculator.html" class="submenu-link">Калкулатор</a></li>
+                            <li><a href="photo-estimate.html" class="submenu-link">Оценка по снимки</a></li>
+                            <li><a href="buy-cars.html" class="submenu-link">Как работи</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="parts.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Авточасти борса</a>
+                        <ul class="submenu">
+                            <li><a href="parts.html" class="submenu-link">Всички части</a></li>
+                            <li><a href="parts.html?cat=engines" class="submenu-link">Двигатели</a></li>
+                            <li><a href="parts.html?cat=transmissions" class="submenu-link">Скоростни кутии</a></li>
+                            <li><a href="parts.html?cat=body" class="submenu-link">Каросерия</a></li>
+                            <li><a href="parts.html?cat=suspension" class="submenu-link">Окачване</a></li>
+                            <li><a href="parts.html?cat=electronics" class="submenu-link">Електроника</a></li>
+                            <li><a href="parts.html?cat=interior" class="submenu-link">Интериор</a></li>
+                            <li><a href="parts.html?cat=other" class="submenu-link">Други</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="accessories.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Автоаксесоари</a>
+                        <ul class="submenu">
+                            <li><a href="accessories.html" class="submenu-link">Всички</a></li>
+                            <li><a href="accessories.html?cat=interior" class="submenu-link">Интериор</a></li>
+                            <li><a href="accessories.html?cat=exterior" class="submenu-link">Екстериор</a></li>
+                            <li><a href="accessories.html?cat=lighting" class="submenu-link">Осветление</a></li>
+                            <li><a href="accessories.html?cat=mats" class="submenu-link">Стелки</a></li>
+                            <li><a href="accessories.html?cat=other" class="submenu-link">Други</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="about.html" class="nav-link" aria-expanded="false" aria-haspopup="true">За нас</a>
+                        <ul class="submenu">
+                            <li><a href="about.html" class="submenu-link">За TuningStoreParts</a></li>
+                            <li><a href="buy-cars.html" class="submenu-link">Как работим</a></li>
+                            <li><a href="about.html" class="submenu-link">Рециклиране</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Контакти</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+
+        <section class="hero" style="padding-top: 40px;">
+            <div class="container">
+                <p style="color: var(--color-muted); font-size: 0.875rem; margin-bottom: 8px;">
+                    <a href="index.html">Начало</a> · Оценка по снимки
+                </p>
+                <h1 style="font-size: 2.25rem; margin-bottom: 16px;">
+                    Оценка по снимки
+                </h1>
+                <p style="max-width: 640px; font-size: 1.0625rem; color: var(--color-muted); margin-bottom: 40px;">
+                    Изпратете снимки на вашия автомобил и ще получите ориентировъчна оценка.
+                    Без регистрация.
+                </p>
+            </div>
+        </section>
+
+        <section style="padding-bottom: 80px;">
+            <div class="container" style="max-width: 760px;">
+
+                <div class="service-card" style="padding: 32px;">
+
+                    <form id="photoForm" enctype="multipart/form-data">
+
+                        <div class="calc-field" style="margin-bottom: 20px;">
+                            <label for="p-name">Име</label>
+                            <input type="text" id="p-name" name="name" placeholder="Иван Иванов" required>
+                        </div>
+
+                        <div class="calc-field" style="margin-bottom: 20px;">
+                            <label for="p-phone">Телефон</label>
+                            <input type="tel" id="p-phone" name="phone" placeholder="+359 88 123 4567" required>
+                        </div>
+
+                        <div class="calc-field" style="margin-bottom: 20px;">
+                            <label for="p-vehicle">Автомобил (марка, модел, година)</label>
+                            <input type="text" id="p-vehicle" name="vehicle" placeholder="напр. Volkswagen Golf 4, 2002" required>
+                        </div>
+
+                        <p style="font-size: 0.9375rem; color: var(--color-muted); margin-bottom: 16px;">
+                            Прикачете снимки:
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
+
+                            <div class="calc-field">
+                                <label for="p-front">Отпред</label>
+                                <input type="file" id="p-front" name="front" accept="image/*">
+                            </div>
+                            <div class="calc-field">
+                                <label for="p-rear">Отзад</label>
+                                <input type="file" id="p-rear" name="rear" accept="image/*">
+                            </div>
+                            <div class="calc-field">
+                                <label for="p-side">Странично</label>
+                                <input type="file" id="p-side" name="side" accept="image/*">
+                            </div>
+                            <div class="calc-field">
+                                <label for="p-engine">Двигател</label>
+                                <input type="file" id="p-engine" name="engine" accept="image/*">
+                            </div>
+                            <div class="calc-field">
+                                <label for="p-interior">Интериор</label>
+                                <input type="file" id="p-interior" name="interior" accept="image/*">
+                            </div>
+                            <div class="calc-field">
+                                <label for="p-dashboard">Табло</label>
+                                <input type="file" id="p-dashboard" name="dashboard" accept="image/*">
+                            </div>
+                            <div class="calc-field">
+                                <label for="p-damage">Щети (ако има)</label>
+                                <input type="file" id="p-damage" name="damage" accept="image/*">
+                            </div>
+                            <div class="calc-field">
+                                <label for="p-other">Друго</label>
+                                <input type="file" id="p-other" name="other" accept="image/*">
+                            </div>
+
+                        </div>
+
+                        <div class="calc-field" style="margin-bottom: 24px;">
+                            <label for="p-notes">Допълнителна информация</label>
+                            <textarea id="p-notes" name="notes" rows="4"
+                                      placeholder="Опишете състоянието, наличните части, дали се движи..."
+                                      style="width: 100%; padding: 14px 16px; font-family: inherit; font-size: 1rem; border: 1px solid var(--color-border); border-radius: 10px; resize: vertical;"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Изпрати за оценка
+                        </button>
+
+                        <p style="font-size: 0.875rem; color: var(--color-muted); margin-top: 16px; text-align: center;">
+                            Ще се свържем с вас до 24 часа.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> TuningStoreParts</span>
+            <span>Изкупуване · Авточасти · Аксесоари</span>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/calculator.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        document.getElementById("photoForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Благодарим! Ще се свържем с вас скоро.");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

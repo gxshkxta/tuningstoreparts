@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TuningStoreParts — изкупуване на автомобили, авточасти втора употреба и автоаксесоари.">
+    <title>TuningStoreParts — Дай цена на старата си кола</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="TuningStoreParts — начало">
+                <img src="assets/logo/logo.svg" alt="" class="brand-logo" width="36" height="36">
+                <span class="brand-name">TuningStoreParts</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Отвори меню" aria-expanded="false" aria-controls="mainNav">
+                <span class="nav-toggle-icon"></span>
+            </button>
+            <nav class="main-nav" id="mainNav" aria-label="Основна навигация">
+                <ul class="nav-list">
+                    <li class="nav-item has-submenu">
+                        <a href="buy-cars.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Изкупуване на коли</a>
+                        <ul class="submenu">
+                            <li><a href="calculator.html" class="submenu-link">Оценка на автомобил</a></li>
+                            <li><a href="calculator.html" class="submenu-link">Калкулатор</a></li>
+                            <li><a href="photo-estimate.html" class="submenu-link">Оценка по снимки</a></li>
+                            <li><a href="buy-cars.html" class="submenu-link">Как работи</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="parts.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Авточасти борса</a>
+                        <ul class="submenu">
+                            <li><a href="parts.html" class="submenu-link">Всички части</a></li>
+                            <li><a href="parts.html?cat=engines" class="submenu-link">Двигатели</a></li>
+                            <li><a href="parts.html?cat=transmissions" class="submenu-link">Скоростни кутии</a></li>
+                            <li><a href="parts.html?cat=body" class="submenu-link">Каросерия</a></li>
+                            <li><a href="parts.html?cat=suspension" class="submenu-link">Окачване</a></li>
+                            <li><a href="parts.html?cat=electronics" class="submenu-link">Електроника</a></li>
+                            <li><a href="parts.html?cat=interior" class="submenu-link">Интериор</a></li>
+                            <li><a href="parts.html?cat=other" class="submenu-link">Други</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="accessories.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Автоаксесоари</a>
+                        <ul class="submenu">
+                            <li><a href="accessories.html" class="submenu-link">Всички</a></li>
+                            <li><a href="vetrobrani.html" class="submenu-link">Ветробрани</a></li>
+                            <li><a href="accessories.html?cat=interior" class="submenu-link">Интериор</a></li>
+                            <li><a href="accessories.html?cat=exterior" class="submenu-link">Екстериор</a></li>
+                            <li><a href="accessories.html?cat=lighting" class="submenu-link">Осветление</a></li>
+                            <li><a href="accessories.html?cat=mats" class="submenu-link">Стелки</a></li>
+                            <li><a href="accessories.html?cat=other" class="submenu-link">Други</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-submenu">
+                        <a href="about.html" class="nav-link" aria-expanded="false" aria-haspopup="true">За нас</a>
+                        <ul class="submenu">
+                            <li><a href="about.html" class="submenu-link">За TuningStoreParts</a></li>
+                            <li><a href="buy-cars.html" class="submenu-link">Как работим</a></li>
+                            <li><a href="about.html" class="submenu-link">Рециклиране</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Контакти</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+
+        <section class="hero">
+            <div class="container hero-grid">
+
+                <div class="hero-left">
+
+                    <h1 class="hero-slogan">
+    Дай цена на старата си кола.<br>
+    Намери част за следващата.
+</h1>
+
+                    <form class="quick-calculator" id="quickCalculator" novalidate>
+
+                        <p class="calc-title">Изчисли стойността</p>
+
+                        <!-- Марка -->
+                        <div class="calc-field">
+                            <label for="qc-make">Марка</label>
+                            <select id="qc-make" name="make" required>
+                                <option value="">— Изберете марка —</option>
+                                <option>Volkswagen</option>
+                                <option>BMW</option>
+                                <option>Mercedes-Benz</option>
+                                <option>Audi</option>
+                                <option>Opel</option>
+                                <option>Ford</option>
+                                <option>Peugeot</option>
+                                <option>Renault</option>
+                                <option>Toyota</option>
+                                <option>Citroën</option>
+                                <option>Fiat</option>
+                                <option>Honda</option>
+                                <option>Hyundai</option>
+                                <option>Kia</option>
+                                <option>Mazda</option>
+                                <option>Nissan</option>
+                                <option>Seat</option>
+                                <option>Škoda</option>
+                                <option>Suzuki</option>
+                                <option>Volvo</option>
+                                <option>Друга</option>
+                            </select>
+                        </div>
+
+                        <!-- Модел -->
+                        <div class="calc-field">
+                            <label for="qc-model">Модел</label>
+                            <input type="text" id="qc-model" name="model"
+                                   placeholder="напр. Golf 4"
+                                   autocomplete="off" required>
+                        </div>
+
+                        <!-- Година + Състояние (2 колони) -->
+                        <div class="calc-row">
+                            <div class="calc-field">
+                                <label for="qc-year">Година</label>
+                                <input type="number" id="qc-year" name="year"
+                                       placeholder="2010" min="1950" max="2026"
+                                       inputmode="numeric" required>
+                            </div>
+                            <div class="calc-field">
+                                <label for="qc-condition">Състояние</label>
+                                <select id="qc-condition" name="condition" required>
+                                    <option value="">— Изберете —</option>
+                                    <option>В движение</option>
+                                    <option>Не е в движение</option>
+                                    <option>Катастрофирал</option>
+                                    <option>За части</option>
+                                    <option>За скрап</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Компоненти (чекбоксове) -->
+                        <div class="calc-field">
+                            <label>Налични компоненти</label>
+                            <div class="calc-checkbox-grid">
+                                <label class="check-item"><input type="checkbox" name="components" value="engine"> Двигател</label>
+                                <label class="check-item"><input type="checkbox" name="components" value="transmission"> Скоростна кутия</label>
+                                <label class="check-item"><input type="checkbox" name="components" value="catalytic"> Катализатор</label>
+                                <label class="check-item"><input type="checkbox" name="components" value="battery"> Акумулатор</label>
+                                <label class="check-item"><input type="checkbox" name="components" value="wheels"> Джанти</label>
+                                <label class="check-item"><input type="checkbox" name="components" value="tires"> Гуми</label>
+                                <label class="check-item"><input type="checkbox" name="components" value="interior"> Интериор</label>
+                                <label class="check-item"><input type="checkbox" name="components" value="documents"> Документи</label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Изчисли стойността
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="hero-right" aria-hidden="true"></div>
+
+            </div>
+        </section>
+
+        <section class="services" aria-label="Основни услуги">
+            <div class="container services-grid">
+
+                <article class="service-card">
+                    <h2>Изкупуване</h2>
+                    <p>Купуваме автомобили за скрап и части по най-добра цена, с бърза оценка и организиран транспорт.</p>
+                    <a href="buy-cars.html" class="btn btn-outline">Научи повече</a>
+                </article>
+
+                <article class="service-card">
+                    <h2>Авточасти</h2>
+                    <p>Използвани авточасти в отлично състояние — двигатели, скоростни кутии, каросерия, окачване и електроника.</p>
+                    <a href="parts.html" class="btn btn-outline">Разгледай части</a>
+                </article>
+
+                <article class="service-card">
+                    <h2>Автоаксесоари</h2>
+                    <p>Аксесоари за интериор, екстериор и осветление — практични решения за всеки автомобил.</p>
+                    <a href="accessories.html" class="btn btn-outline">Разгледай аксесоари</a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> TuningStoreParts</span>
+            <span>Изкупуване · Авточасти · Аксесоари</span>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/calculator.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

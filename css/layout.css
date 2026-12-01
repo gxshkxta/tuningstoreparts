@@ -1,0 +1,287 @@
+/* ============================================================
+   TUNINGSTOREPARTS — LAYOUT
+   ============================================================ */
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ============================================================
+   GLOBAL BACKGROUND LAYER
+   ============================================================ */
+
+.site-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+body:not(.has-background) .site-background {
+    display: none;
+}
+
+body.has-background {
+    background-color: #eef1f3;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    height: 72px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dce1e5;
+    z-index: 100;
+}
+
+.header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+/* ============================================================
+   MAIN + HERO
+   ============================================================ */
+
+.site-main {
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    padding: 24px 0 32px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: flex-start;
+    min-height: auto;
+}
+
+.hero-left {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.hero-right {
+    /* Празно — колата е в background слоя */
+    min-height: 100px;
+}
+
+.hero-slogan {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #26313d;
+    letter-spacing: -0.01em;
+    margin: 0;
+    max-width: 100%;
+}
+
+/* ============================================================
+   SERVICES
+   ============================================================ */
+
+.services {
+    padding: 40px 0 80px;
+    position: relative;
+    z-index: 1;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.site-footer {
+    background-color: #ffffff;
+    border-top: 1px solid #dce1e5;
+    padding: 40px 0;
+    color: #6d7680;
+    font-size: 0.875rem;
+    position: relative;
+    z-index: 1;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* ============================================================
+   PAGE HEADER (за вътрешни страници)
+   ============================================================ */
+
+.page-header {
+    padding: 32px 0 24px;
+    position: relative;
+    z-index: 1;
+}
+
+.breadcrumb {
+    font-size: 0.875rem;
+    color: #6d7680;
+    margin: 0 0 8px;
+}
+
+.breadcrumb a {
+    color: #6d7680;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #2f4f6b;
+}
+
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 12px;
+    color: #26313d;
+    line-height: 1.2;
+}
+
+.page-lead {
+    max-width: 720px;
+    font-size: 1rem;
+    color: #6d7680;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+/* Tablet landscape */
+@media (max-width: 1024px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-right {
+        display: none;
+    }
+    .hero-slogan {
+        font-size: 2rem;
+    }
+        .site-background {
+        background-position: center center;
+        background-size: cover;
+    }
+}
+
+/* Tablet portrait + Mobile */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+    .site-header {
+        height: 64px;
+    }
+    .hero {
+        padding: 20px 0 32px;
+    }
+    .hero-slogan {
+        font-size: 1.625rem;
+        line-height: 1.2;
+    }
+    .services {
+        padding: 32px 0 56px;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+        .site-background {
+        background-position: center center;
+        background-size: cover;
+        opacity: 0.18;
+    }
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        border-bottom: 1px solid #dce1e5;
+        padding: 16px 20px;
+        z-index: 200;
+    }
+    .main-nav.is-open {
+        display: block;
+    }
+    .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .nav-link {
+        width: 100%;
+        padding: 16px 8px;
+        justify-content: space-between;
+        border-bottom: 1px solid #dce1e5;
+        border-radius: 0;
+    }
+    .submenu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: none;
+        border-radius: 0;
+        padding: 0 0 0 16px;
+        display: none;
+    }
+    .nav-item.has-submenu.is-open .submenu {
+        display: block;
+    }
+    .nav-toggle {
+        display: inline-flex;
+    }
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+    .page-title {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 390px) {
+    .container {
+        padding: 0 16px;
+    }
+    .hero-slogan {
+        font-size: 1.5rem;
+    }
+}
