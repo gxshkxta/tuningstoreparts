@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Свържете се с TuningStoreParts — телефон, имейл, Viber, WhatsApp.">
-    <title>Контакти — TuningStoreParts</title>
+    <meta name="description" content="Изчисли стойността на автомобила си бързо и лесно.">
+    <title>Калкулатор — TuningStoreParts</title>
 
     <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg">
     <link rel="stylesheet" href="css/variables.css">
@@ -34,7 +34,7 @@
                             <li><a href="calculator.html" class="submenu-link">Оценка на автомобил</a></li>
                             <li><a href="calculator.html" class="submenu-link">Калкулатор</a></li>
                             <li><a href="photo-estimate.html" class="submenu-link">Оценка по снимки</a></li>
-                            <li><a href="buy-cars.html" class="submenu-link">Как работи</a></li>
+                            <li><a href="how-it-works.html" class="submenu-link">Как работи</a></li>
                         </ul>
                     </li>
                     <li class="nav-item has-submenu">
@@ -54,6 +54,7 @@
                         <a href="accessories.html" class="nav-link" aria-expanded="false" aria-haspopup="true">Автоаксесоари</a>
                         <ul class="submenu">
                             <li><a href="accessories.html" class="submenu-link">Всички</a></li>
+                            <li><a href="vetrobrani.html" class="submenu-link">Ветробрани</a></li>
                             <li><a href="accessories.html?cat=interior" class="submenu-link">Интериор</a></li>
                             <li><a href="accessories.html?cat=exterior" class="submenu-link">Екстериор</a></li>
                             <li><a href="accessories.html?cat=lighting" class="submenu-link">Осветление</a></li>
@@ -65,7 +66,7 @@
                         <a href="about.html" class="nav-link" aria-expanded="false" aria-haspopup="true">За нас</a>
                         <ul class="submenu">
                             <li><a href="about.html" class="submenu-link">За TuningStoreParts</a></li>
-                            <li><a href="buy-cars.html" class="submenu-link">Как работим</a></li>
+                            <li><a href="how-it-works.html" class="submenu-link">Как работим</a></li>
                             <li><a href="about.html" class="submenu-link">Рециклиране</a></li>
                         </ul>
                     </li>
@@ -81,92 +82,176 @@
 
         <section class="page-header">
             <div class="container">
-                <p class="breadcrumb"><a href="index.html">Начало</a> · Контакти</p>
-                <h1 class="page-title">Свържете се с нас</h1>
+                <p class="breadcrumb"><a href="index.html">Начало</a> · Калкулатор</p>
+                <h1 class="page-title">Калкулатор за оценка на автомобил</h1>
                 <p class="page-lead">
-                    Обадете се, пишете ни или ни изпратете съобщение. Отговаряме бързо.
+                    Попълнете формата, за да получите ориентировъчна оценка на вашия автомобил.
+                    Без регистрация. Ако искате да изпратите снимки — използвайте
+                    <a href="photo-estimate.html">оценка по снимки</a>.
                 </p>
             </div>
         </section>
 
         <section style="padding-bottom: 80px;">
-            <div class="container">
+            <div class="container" style="max-width: 760px;">
 
-                <!-- QUICK CONTACT BUTTONS -->
-                <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px;">
-                    <a href="tel:+359000000000" class="btn btn-primary">📞 Обади се</a>
-                    <a href="viber://chat?number=%2B359000000000" class="btn btn-outline">Viber</a>
-                    <a href="https://wa.me/359000000000" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-                    <a href="https://m.me/tuningstoreparts" class="btn btn-outline" target="_blank" rel="noopener">Messenger</a>
-                </div>
+                <form id="fullCalculator" novalidate class="service-card" style="padding: 32px;">
 
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
-
-                    <!-- CONTACT INFO -->
-                    <div>
-                        <h2 style="font-size: 1.25rem; margin-bottom: 20px;">Контактна информация</h2>
-
-                        <div style="display: flex; flex-direction: column; gap: 20px;">
-
-                            <div>
-                                <p style="font-size: 0.8125rem; font-weight: 600; color: var(--color-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">Телефон</p>
-                                <p style="margin: 0;"><a href="tel:+359000000000" style="font-size: 1.0625rem;">+359 000 000 000</a></p>
-                            </div>
-
-                            <div>
-                                <p style="font-size: 0.8125rem; font-weight: 600; color: var(--color-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">Имейл</p>
-                                <p style="margin: 0;"><a href="mailto:info@tuningstoreparts.bg" style="font-size: 1.0625rem;">info@tuningstoreparts.bg</a></p>
-                            </div>
-
-                            <div>
-                                <p style="font-size: 0.8125rem; font-weight: 600; color: var(--color-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">Локация</p>
-                                <p style="margin: 0; color: var(--color-text-soft);">България · обслужваме цялата страна</p>
-                            </div>
-
-                            <div>
-                                <p style="font-size: 0.8125rem; font-weight: 600; color: var(--color-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">Работно време</p>
-                                <p style="margin: 0; color: var(--color-text-soft);">
-                                    Понеделник – Петък: 9:00 – 18:00<br>
-                                    Събота: 10:00 – 14:00<br>
-                                    Неделя: почивен ден
-                                </p>
-                            </div>
-
+                    <!-- ЛОКАЦИЯ -->
+                    <div class="calc-section">
+                        <h2 class="calc-section-title">Локация</h2>
+                        <div class="calc-field">
+                            <label for="c-location">Град / населено място</label>
+                            <input type="text" id="c-location" name="location" placeholder="напр. София" required>
                         </div>
                     </div>
 
-                    <!-- CONTACT FORM -->
-                    <div class="service-card" style="padding: 32px;">
-                        <h2 style="font-size: 1.25rem; margin: 0 0 20px;">Изпратете съобщение</h2>
+                    <!-- АВТОМОБИЛ -->
+                    <div class="calc-section">
+                        <h2 class="calc-section-title">Автомобил</h2>
 
-                        <form id="contactForm" novalidate>
-                            <div class="calc-field" style="margin-bottom: 16px;">
-                                <label for="cf-name">Име</label>
-                                <input type="text" id="cf-name" name="name" placeholder="Иван Иванов" required>
+                        <div class="calc-row">
+                            <div class="calc-field">
+                                <label for="c-make">Марка</label>
+                                <select id="c-make" name="make" required>
+                                    <option value="">— Изберете —</option>
+                                    <option>Volkswagen</option>
+                                    <option>BMW</option>
+                                    <option>Mercedes-Benz</option>
+                                    <option>Audi</option>
+                                    <option>Opel</option>
+                                    <option>Ford</option>
+                                    <option>Peugeot</option>
+                                    <option>Renault</option>
+                                    <option>Toyota</option>
+                                    <option>Citroën</option>
+                                    <option>Fiat</option>
+                                    <option>Honda</option>
+                                    <option>Hyundai</option>
+                                    <option>Kia</option>
+                                    <option>Mazda</option>
+                                    <option>Nissan</option>
+                                    <option>Seat</option>
+                                    <option>Škoda</option>
+                                    <option>Suzuki</option>
+                                    <option>Volvo</option>
+                                    <option>Друга</option>
+                                </select>
                             </div>
 
-                            <div class="calc-field" style="margin-bottom: 16px;">
-                                <label for="cf-phone">Телефон</label>
-                                <input type="tel" id="cf-phone" name="phone" placeholder="+359 88 123 4567" required>
+                            <div class="calc-field">
+                                <label for="c-model">Модел</label>
+                                <input type="text" id="c-model" name="model" placeholder="напр. Golf 4" required>
+                            </div>
+                        </div>
+
+                        <div class="calc-row">
+                            <div class="calc-field">
+                                <label for="c-generation">Поколение (незадължително)</label>
+                                <input type="text" id="c-generation" name="generation" placeholder="напр. Mk4">
                             </div>
 
-                            <div class="calc-field" style="margin-bottom: 16px;">
-                                <label for="cf-email">Имейл (незадължително)</label>
-                                <input type="email" id="cf-email" name="email" placeholder="ivan@example.com">
+                            <div class="calc-field">
+                                <label for="c-year">Година</label>
+                                <input type="number" id="c-year" name="year" min="1950" max="2026" placeholder="2010" required>
                             </div>
-
-                            <div class="calc-field" style="margin-bottom: 24px;">
-                                <label for="cf-message">Съобщение</label>
-                                <textarea id="cf-message" name="message" rows="5" required
-                                          placeholder="Опишете с какво можем да помогнем..."
-                                          style="width: 100%; padding: 14px 16px; font-family: inherit; font-size: 1rem; border: 1px solid var(--color-border); border-radius: 10px; resize: vertical;"></textarea>
-                            </div>
-
-                            <button type="submit" class="btn btn-primary btn-block">Изпрати</button>
-                        </form>
+                        </div>
                     </div>
 
-                </div>
+                    <!-- СЪСТОЯНИЕ -->
+                    <div class="calc-section">
+                        <h2 class="calc-section-title">Състояние</h2>
+
+                        <div class="calc-row">
+                            <div class="calc-field">
+                                <label for="c-condition">Състояние на автомобила</label>
+                                <select id="c-condition" name="condition" required>
+                                    <option value="">— Изберете —</option>
+                                    <option>В движение</option>
+                                    <option>Не е в движение</option>
+                                    <option>Катастрофирал</option>
+                                    <option>За части</option>
+                                    <option>За скрап</option>
+                                </select>
+                            </div>
+
+                            <div class="calc-field">
+                                <label for="c-transport">Транспорт</label>
+                                <select id="c-transport" name="transport" required>
+                                    <option value="">— Изберете —</option>
+                                    <option>Да, има нужда от транспорт</option>
+                                    <option>Не, автомобилът се движи</option>
+                                    <option>Ще го докарам сам</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- КОМПОНЕНТИ -->
+                    <div class="calc-section">
+                        <h2 class="calc-section-title">Налични компоненти</h2>
+                        <p style="color: var(--color-muted); font-size: 0.9375rem; margin-bottom: 16px;">
+                            Отбележете какво е налично и в изправност.
+                        </p>
+
+                        <div class="calc-checkbox-grid">
+                            <label class="check-item"><input type="checkbox" name="components" value="engine"> Двигател</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="transmission"> Скоростна кутия</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="catalytic"> Катализатор</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="battery"> Акумулатор</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="wheels"> Джанти</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="tires"> Гуми</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="interior"> Интериор</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="documents"> Документи</label>
+                            <label class="check-item"><input type="checkbox" name="components" value="other"> Друго</label>
+                        </div>
+                    </div>
+
+                    <!-- КОНТАКТИ -->
+                    <div class="calc-section">
+                        <h2 class="calc-section-title">Контакти</h2>
+
+                        <div class="calc-row">
+                            <div class="calc-field">
+                                <label for="c-name">Име</label>
+                                <input type="text" id="c-name" name="name" placeholder="Иван Иванов" required>
+                            </div>
+
+                            <div class="calc-field">
+                                <label for="c-phone">Телефон</label>
+                                <input type="tel" id="c-phone" name="phone" placeholder="+359 88 123 4567" required>
+                            </div>
+                        </div>
+
+                        <div class="calc-field">
+                            <label for="c-email">Имейл (незадължително)</label>
+                            <input type="email" id="c-email" name="email" placeholder="ivan@example.com">
+                        </div>
+                    </div>
+
+                    <!-- РЕЗУЛТАТ (скрит първоначално) -->
+                    <div id="calc-result" hidden style="text-align: center; padding: 24px 0 8px;">
+                        <h2 style="font-size: 1.5rem; margin-bottom: 12px;">Ориентировъчна оценка</h2>
+                        <p style="font-size: 2.5rem; font-weight: 700; color: var(--color-accent); margin: 20px 0;">
+                            <span id="result-min">0</span> — <span id="result-max">0</span> лв.
+                        </p>
+                        <p style="color: var(--color-muted); margin-bottom: 24px;">
+                            Това е ориентировъчна оценка. Ще се свържем с вас за потвърждение.
+                        </p>
+                        <a href="photo-estimate.html" class="btn btn-outline" style="margin-right: 8px;">
+                            Искам оценка по снимки
+                        </a>
+                        <a href="index.html" class="btn btn-primary">Към начало</a>
+                    </div>
+
+                    <!-- SUBMIT -->
+                    <div id="calc-submit-wrap" style="margin-top: 32px;">
+                        <button type="submit" class="btn btn-primary btn-block" id="calc-submit">
+                            Изчисли стойността
+                        </button>
+                    </div>
+
+                </form>
 
             </div>
         </section>
@@ -181,23 +266,70 @@
     </footer>
 
     <style>
-        @media (max-width: 768px) {
-            .container > div[style*="grid-template-columns: 1fr 1fr"] {
-                grid-template-columns: 1fr !important;
+        .calc-section {
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--color-border);
+        }
+        .calc-section:last-of-type {
+            border-bottom: none;
+        }
+        .calc-section-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: var(--color-text);
+            margin: 0 0 16px;
+        }
+        .calc-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        .calc-row .calc-field + .calc-field {
+            margin-top: 0;
+        }
+        .calc-checkbox-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px;
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9375rem;
+            transition: border-color 0.15s, background-color 0.15s;
+        }
+        .check-item:hover {
+            border-color: var(--color-accent);
+            background-color: var(--color-accent-soft);
+        }
+        .check-item input {
+            accent-color: var(--color-accent);
+            cursor: pointer;
+        }
+        .calc-section .calc-field + .calc-field {
+            margin-top: 12px;
+        }
+        @media (max-width: 600px) {
+            .calc-row {
+                grid-template-columns: 1fr;
+            }
+            .calc-checkbox-grid {
+                grid-template-columns: 1fr;
             }
         }
     </style>
 
     <script src="js/config.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/calculator.js"></script>
     <script>
         document.getElementById("year").textContent = new Date().getFullYear();
-
-        document.getElementById("contactForm").addEventListener("submit", function (e) {
-            e.preventDefault();
-            alert("Благодарим! Ще се свържем с вас скоро.");
-            this.reset();
-        });
     </script>
 
 </body>

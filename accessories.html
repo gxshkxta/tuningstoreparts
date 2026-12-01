@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Детайл на автоаксесоар — TuningStoreParts.">
-    <title>Аксесоар — TuningStoreParts</title>
+    <meta name="description" content="Автоаксесоари за интериор, екстериор и осветление — TuningStoreParts.">
+    <title>Автоаксесоари — TuningStoreParts</title>
 
     <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg">
     <link rel="stylesheet" href="css/variables.css">
@@ -82,19 +82,32 @@
 
         <section class="page-header">
             <div class="container">
-                <p class="breadcrumb">
-                    <a href="index.html">Начало</a> ·
-                    <a href="accessories.html">Автоаксесоари</a> ·
-                    <span id="acc-breadcrumb">Детайл</span>
+                <p class="breadcrumb"><a href="index.html">Начало</a> · Автоаксесоари</p>
+                <h1 class="page-title">Автоаксесоари</h1>
+                <p class="page-lead">
+                    Практични аксесоари за вашия автомобил — интериор, екстериор, осветление и още.
                 </p>
             </div>
         </section>
 
         <section style="padding-bottom: 80px;">
             <div class="container">
-                <div class="detail-grid" id="accessoryDetail">
+
+                <!-- FILTER CHIPS -->
+                <div class="filter-bar">
+                    <a href="accessories.html" class="filter-chip active">Всички</a>
+                    <a href="accessories.html?cat=interior" class="filter-chip">Интериор</a>
+                    <a href="accessories.html?cat=exterior" class="filter-chip">Екстериор</a>
+                    <a href="accessories.html?cat=lighting" class="filter-chip">Осветление</a>
+                    <a href="accessories.html?cat=mats" class="filter-chip">Стелки</a>
+                    <a href="accessories.html?cat=other" class="filter-chip">Други</a>
+                </div>
+
+                <!-- PRODUCT GRID -->
+                <div class="product-grid" id="accessoriesGrid">
                     <!-- Попълва се от js/catalog.js -->
                 </div>
+
             </div>
         </section>
 
