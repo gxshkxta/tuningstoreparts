@@ -25,7 +25,6 @@
     }
 
     function formatBrandName(slug) {
-        /* land-rover → Land Rover; alfa-romeo → Alfa Romeo */
         return slug
             .split("-")
             .map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); })
@@ -152,7 +151,6 @@
         }
 
         currentBrand = brand;
-        setHeader("brands", brand);
         setHeader("models", brand);
         renderModels(brand, searchEl.value);
     }
